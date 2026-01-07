@@ -1,0 +1,1086 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>السيرة الذاتية - محمد صالح ناصر الشرمان اليامي</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Cairo', sans-serif;
+            line-height: 1.6;
+            color: #2c3e50;
+            background: #f8f9fa;
+            direction: rtl;
+        }
+
+        .container {
+            max-width: 210mm;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 0 30px rgba(0,0,0,0.1);
+        }
+
+        /* Header Section */
+        .header {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            padding: 50px 60px 40px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120"><path d="M0,0 Q300,60 600,30 T1200,0 L1200,120 L0,120 Z" fill="rgba(255,255,255,0.05)"/></svg>') no-repeat bottom;
+            background-size: cover;
+        }
+
+        .header-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .name {
+            font-size: 42px;
+            font-weight: 900;
+            margin-bottom: 8px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+            letter-spacing: 1px;
+        }
+
+        .title {
+            font-size: 20px;
+            font-weight: 400;
+            opacity: 0.95;
+            margin-bottom: 25px;
+            letter-spacing: 0.5px;
+        }
+
+        .contact-info {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px;
+            margin-top: 25px;
+            font-size: 14px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            background: rgba(255,255,255,0.1);
+            padding: 10px 15px;
+            border-radius: 8px;
+            backdrop-filter: blur(10px);
+        }
+
+        .contact-item .icon {
+            font-size: 18px;
+            opacity: 0.9;
+        }
+
+        /* Main Content */
+        .content {
+            padding: 40px 60px 60px;
+        }
+
+        .section {
+            margin-bottom: 35px;
+            page-break-inside: avoid;
+        }
+
+        .section-title {
+            font-size: 24px;
+            font-weight: 700;
+            color: #1e3c72;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #2a5298;
+            position: relative;
+            display: inline-block;
+            width: 100%;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -3px;
+            right: 0;
+            width: 80px;
+            height: 3px;
+            background: linear-gradient(90deg, #f39c12, transparent);
+        }
+
+        /* Summary Box */
+        .summary-box {
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            padding: 25px;
+            border-radius: 12px;
+            border-right: 5px solid #2a5298;
+            font-size: 15px;
+            line-height: 1.8;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        /* Licenses Grid */
+        .licenses-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin-bottom: 25px;
+        }
+
+        .license-card {
+            background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+            padding: 20px;
+            border-radius: 10px;
+            border: 2px solid #e9ecef;
+            transition: all 0.3s ease;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+
+        .license-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            border-color: #2a5298;
+        }
+
+        .license-title {
+            font-weight: 700;
+            color: #1e3c72;
+            font-size: 16px;
+            margin-bottom: 8px;
+        }
+
+        .license-number {
+            color: #7f8c8d;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .license-org {
+            color: #95a5a6;
+            font-size: 13px;
+            margin-top: 5px;
+        }
+
+        /* Memberships */
+        .memberships {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .membership-badge {
+            background: linear-gradient(135deg, #2a5298 0%, #1e3c72 100%);
+            color: white;
+            padding: 12px 24px;
+            border-radius: 25px;
+            font-size: 14px;
+            font-weight: 600;
+            box-shadow: 0 3px 10px rgba(30, 60, 114, 0.3);
+        }
+
+        /* Education */
+        .education-item {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            border-right: 4px solid #f39c12;
+        }
+
+        .degree {
+            font-size: 18px;
+            font-weight: 700;
+            color: #2c3e50;
+            margin-bottom: 8px;
+        }
+
+        .university {
+            color: #7f8c8d;
+            font-size: 15px;
+            font-weight: 600;
+        }
+
+        /* Experience */
+        .experience-item {
+            margin-bottom: 30px;
+            padding: 25px;
+            background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+            border-radius: 12px;
+            border-right: 4px solid #2a5298;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        .job-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 15px;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .job-title {
+            font-size: 18px;
+            font-weight: 700;
+            color: #1e3c72;
+        }
+
+        .job-date {
+            background: #2a5298;
+            color: white;
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: 600;
+            white-space: nowrap;
+        }
+
+        .company {
+            color: #7f8c8d;
+            font-size: 15px;
+            margin-bottom: 12px;
+            font-weight: 600;
+        }
+
+        .responsibilities {
+            list-style: none;
+        }
+
+        .responsibilities li {
+            
+            position: relative;
+            color: #555;
+            font-size: 14px;
+            line-height: 1.7;
+            padding-right: 1.5rem;
+        }
+
+        .responsibilities li::before {
+            content: '◆';
+            position: absolute;
+            right: 0;
+            color: #f39c12;
+            font-size: 12px;
+        }
+
+        /* Training Courses */
+        .training-category {
+            margin-bottom: 25px;
+        }
+
+        .category-title {
+            font-size: 16px;
+            font-weight: 700;
+            color: #1e3c72;
+            margin-bottom: 12px;
+            padding: 10px 15px;
+            background: linear-gradient(135deg, #e9ecef 0%, #f8f9fa 100%);
+            border-radius: 8px;
+            border-right: 3px solid #f39c12;
+        }
+
+        .course-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 10px;
+            padding-right: 15px;
+        }
+
+        .course-item {
+            padding: 8px 12px;
+            background: white;
+            border: 1px solid #e9ecef;
+            border-radius: 6px;
+            font-size: 13px;
+            color: #555;
+            transition: all 0.2s ease;
+        }
+
+        .course-item:hover {
+            background: #f8f9fa;
+            border-color: #2a5298;
+            transform: translateX(-2px);
+        }
+
+        /* Skills */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .skill-category {
+            background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+            padding: 20px;
+            border-radius: 10px;
+            border-top: 3px solid #2a5298;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+
+        .skill-category-title {
+            font-size: 16px;
+            font-weight: 700;
+            color: #1e3c72;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #e9ecef;
+        }
+
+        .skill-list {
+            list-style: none;
+        }
+
+        .skill-list li {
+            padding: 6px 0 6px 20px;
+            position: relative;
+            color: #555;
+            font-size: 14px;
+            line-height: 1.6;
+            padding-right: 1.5rem ;
+        }
+
+        .skill-list li::before {
+            content: '✓';
+            position: absolute;
+            right: 0;
+            color: #27ae60;
+            font-weight: 700;
+        }
+
+        /* Objective */
+        .objective-box {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            padding: 25px;
+            border-radius: 12px;
+            font-size: 15px;
+            line-height: 1.9;
+            box-shadow: 0 5px 20px rgba(30, 60, 114, 0.3);
+        }
+
+        /* Languages */
+        .languages {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .language-item {
+            flex: 1;
+            min-width: 200px;
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            border: 2px solid #e9ecef;
+        }
+
+        .language-name {
+            font-size: 18px;
+            font-weight: 700;
+            color: #1e3c72;
+            margin-bottom: 8px;
+        }
+
+        .language-level {
+            color: #7f8c8d;
+            font-size: 14px;
+        }
+
+        /* Footer */
+        .footer {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 13px;
+        }
+
+        /* Print Styles - Perfect PDF Output */
+        @media print {
+            /* Reset for print */
+            * {
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
+                color-adjust: exact !important;
+            }
+
+            body {
+                background: white !important;
+                margin: 0;
+                padding: 0;
+                width: 210mm;
+                font-size: 11pt;
+            }
+
+            .container {
+                box-shadow: none !important;
+                max-width: 100% !important;
+                width: 100% !important;
+                margin: 0 !important;
+                padding: 0 !important;
+            }
+
+            /* Header optimization for print */
+            .header {
+                background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%) !important;
+                -webkit-print-color-adjust: exact !important;
+                padding: 30px 40px 25px !important;
+                page-break-after: avoid !important;
+                break-after: avoid !important;
+            }
+
+            .header::before {
+                display: block !important;
+                -webkit-print-color-adjust: exact !important;
+            }
+
+            .name {
+                font-size: 36pt !important;
+                color: white !important;
+                page-break-after: avoid !important;
+            }
+
+            .title {
+                font-size: 16pt !important;
+                color: white !important;
+                opacity: 1 !important;
+            }
+
+            .contact-info {
+                grid-template-columns: repeat(2, 1fr) !important;
+                gap: 8px !important;
+                font-size: 10pt !important;
+                page-break-after: avoid !important;
+            }
+
+            .contact-item {
+                background: rgba(255,255,255,0.15) !important;
+                -webkit-print-color-adjust: exact !important;
+                padding: 8px 12px !important;
+                color: white !important;
+            }
+
+            /* Content sections */
+            .content {
+                padding: 25px 40px 30px !important;
+            }
+
+            .section {
+                page-break-inside: avoid !important;
+                break-inside: avoid !important;
+                margin-bottom: 20px !important;
+            }
+
+            .section-title {
+                font-size: 18pt !important;
+                color: #1e3c72 !important;
+                margin-bottom: 12px !important;
+                padding-bottom: 6px !important;
+                page-break-after: avoid !important;
+                break-after: avoid !important;
+                -webkit-print-color-adjust: exact !important;
+            }
+
+            .section-title::after {
+                display: block !important;
+                -webkit-print-color-adjust: exact !important;
+            }
+
+            /* Summary box */
+            .summary-box {
+                background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%) !important;
+                -webkit-print-color-adjust: exact !important;
+                padding: 15px !important;
+                font-size: 11pt !important;
+                line-height: 1.6 !important;
+                page-break-inside: avoid !important;
+                border-right: 4px solid #2a5298 !important;
+            }
+
+            /* Licenses */
+            .licenses-grid {
+                display: grid !important;
+                grid-template-columns: repeat(3, 1fr) !important;
+                gap: 12px !important;
+                page-break-inside: avoid !important;
+            }
+
+            .license-card {
+                background: white !important;
+                border: 1.5px solid #e9ecef !important;
+                padding: 12px !important;
+                page-break-inside: avoid !important;
+                box-shadow: none !important;
+            }
+
+            .license-card:hover {
+                transform: none !important;
+            }
+
+            .license-title {
+                font-size: 12pt !important;
+            }
+
+            .license-number,
+            .license-org {
+                font-size: 10pt !important;
+            }
+
+            /* Memberships */
+            .memberships {
+                page-break-inside: avoid !important;
+            }
+
+            .membership-badge {
+                background: linear-gradient(135deg, #2a5298 0%, #1e3c72 100%) !important;
+                -webkit-print-color-adjust: exact !important;
+                color: white !important;
+                padding: 8px 16px !important;
+                font-size: 11pt !important;
+                box-shadow: none !important;
+            }
+
+            /* Education */
+            .education-item {
+                background: #f8f9fa !important;
+                -webkit-print-color-adjust: exact !important;
+                padding: 12px !important;
+                page-break-inside: avoid !important;
+                border-right: 3px solid #f39c12 !important;
+            }
+
+            .degree {
+                font-size: 14pt !important;
+            }
+
+            .university {
+                font-size: 11pt !important;
+            }
+
+            /* Experience */
+            .experience-item {
+                page-break-inside: avoid !important;
+                break-inside: avoid !important;
+                margin-bottom: 15px !important;
+                padding: 15px !important;
+                background: white !important;
+                border: 1px solid #e9ecef !important;
+                border-right: 3px solid #2a5298 !important;
+                box-shadow: none !important;
+            }
+
+            .job-header {
+                page-break-after: avoid !important;
+                margin-bottom: 10px !important;
+            }
+
+            .job-title {
+                font-size: 14pt !important;
+                page-break-after: avoid !important;
+            }
+
+            .job-date {
+                background: #2a5298 !important;
+                -webkit-print-color-adjust: exact !important;
+                color: white !important;
+                padding: 4px 12px !important;
+                font-size: 10pt !important;
+            }
+
+            .company {
+                font-size: 11pt !important;
+                page-break-after: avoid !important;
+            }
+
+            .responsibilities {
+                page-break-before: avoid !important;
+            }
+
+            .responsibilities li {
+                font-size: 10pt !important;
+                line-height: 1.5 !important;
+                padding: 4px 0 4px 20px !important;
+                padding-right: 1.7rem !important;
+            }
+
+            .responsibilities li::before {
+                -webkit-print-color-adjust: exact !important;
+            }
+
+            /* Training courses */
+            .training-category {
+                page-break-inside: avoid !important;
+                margin-bottom: 15px !important;
+            }
+
+            .category-title {
+                font-size: 12pt !important;
+                padding: 8px 12px !important;
+                page-break-after: avoid !important;
+                background: #f8f9fa !important;
+                -webkit-print-color-adjust: exact !important;
+                border-right: 2px solid #f39c12 !important;
+            }
+
+            .course-list {
+                grid-template-columns: repeat(3, 1fr) !important;
+                gap: 6px !important;
+                page-break-before: avoid !important;
+            }
+
+            .course-item {
+                font-size: 9pt !important;
+                padding: 6px 10px !important;
+                border: 1px solid #dee2e6 !important;
+                background: white !important;
+            }
+
+            .course-item:hover {
+                transform: none !important;
+            }
+
+            /* Skills */
+            .skills-grid {
+                display: grid !important;
+                grid-template-columns: repeat(2, 1fr) !important;
+                gap: 15px !important;
+                page-break-inside: avoid !important;
+            }
+
+            .skill-category {
+                page-break-inside: avoid !important;
+                break-inside: avoid !important;
+                background: white !important;
+                padding: 12px !important;
+                border: 1px solid #e9ecef !important;
+                border-top: 2px solid #2a5298 !important;
+                box-shadow: none !important;
+            }
+
+            .skill-category-title {
+                font-size: 13pt !important;
+                page-break-after: avoid !important;
+            }
+
+            .skill-list li {
+                font-size: 10pt !important;
+                padding: 3px 0 3px 18px !important;
+                padding-right: 1.5rem !important;
+            }
+
+            .skill-list li::before {
+                -webkit-print-color-adjust: exact !important;
+            }
+
+            /* Objective */
+            .objective-box {
+                background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%) !important;
+                -webkit-print-color-adjust: exact !important;
+                color: white !important;
+                padding: 15px !important;
+                font-size: 11pt !important;
+                line-height: 1.7 !important;
+                page-break-inside: avoid !important;
+            }
+
+            /* Languages */
+            .languages {
+                display: flex !important;
+                gap: 15px !important;
+                page-break-inside: avoid !important;
+            }
+
+            .language-item {
+                background: #f8f9fa !important;
+                -webkit-print-color-adjust: exact !important;
+                padding: 12px !important;
+                border: 1px solid #e9ecef !important;
+            }
+
+            .language-name {
+                font-size: 14pt !important;
+            }
+
+            .language-level {
+                font-size: 10pt !important;
+            }
+
+            /* Footer */
+            .footer {
+                background: #2c3e50 !important;
+                -webkit-print-color-adjust: exact !important;
+                color: white !important;
+                padding: 12px !important;
+                font-size: 10pt !important;
+                page-break-before: avoid !important;
+            }
+
+            /* Ensure backgrounds print */
+            .header,
+            .summary-box,
+            .license-card,
+            .membership-badge,
+            .education-item,
+            .experience-item,
+            .category-title,
+            .skill-category,
+            .objective-box,
+            .language-item,
+            .footer,
+            .job-date {
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
+                color-adjust: exact !important;
+            }
+
+            /* Remove hover effects */
+            *:hover {
+                transform: none !important;
+                box-shadow: none !important;
+            }
+        }
+
+        /* Page setup */
+        @page {
+            size: A4 portrait;
+            margin: 0;
+        }
+
+        @page :first {
+            margin-top: 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <div class="header-content">
+                <h1 class="name">محمد صالح ناصر الشرمان اليامي</h1>
+                <p class="title">محامي مرخص | مستشار قانوني | موثق معتمد</p>
+
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <span class="icon">📧</span>
+                        <span>m.fatat1414@gmail.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <span class="icon">📱</span>
+                        <span>0553137047</span>
+                    </div>
+                    <div class="contact-item">
+                        <span class="icon">🆔</span>
+                        <span>1080771098</span>
+                    </div>
+                    <div class="contact-item">
+                        <span class="icon">📍</span>
+                        <span>نجران، المملكة العربية السعودية</span>
+                    </div>
+                    <div class="contact-item">
+                        <span class="icon">📅</span>
+                        <span>20 فبراير 1994</span>
+                    </div>
+                    <div class="contact-item">
+                        <span class="icon">👤</span>
+                        <span>متزوج</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="content">
+            <!-- Professional Summary -->
+            <div class="section">
+                <h2 class="section-title">الملخص المهني</h2>
+                <div class="summary-box">
+                    محامي مرخص يتمتع بخبرة قانونية واسعة وتدريب متخصص في المنازعات التجارية والقضايا الجزائية والإدارية وقضايا العمل. حاصل على تراخيص مهنية متعددة تشمل ممارسة المحاماة والتوثيق والتسجيل العقاري. سجل حافل في البحث القانوني وتمثيل العملاء وإدارة القضايا. مهارات تحليلية قوية مع قدرات تواصل ممتازة والتزام بتقديم خدمات قانونية عالية الجودة.
+                </div>
+            </div>
+
+            <!-- Licenses -->
+            <div class="section">
+                <h2 class="section-title">التراخيص والشهادات المهنية</h2>
+                <div class="licenses-grid">
+                    <div class="license-card">
+                        <div class="license-title">ترخيص ممارسة مهنة المحاماة</div>
+                        <div class="license-number">رقم الترخيص: 452947</div>
+                        <div class="license-org">الهيئة السعودية للمحامين</div>
+                    </div>
+                    <div class="license-card">
+                        <div class="license-title">ترخيص مزاولة أعمال التوثيق</div>
+                        <div class="license-number">رقم الترخيص: 110212/47</div>
+                        <div class="license-org">وزارة العدل</div>
+                    </div>
+                    <div class="license-card">
+                        <div class="license-title">ترخيص ممارسة أعمال مسجل عقاري</div>
+                        <div class="license-number">رقم الترخيص: 2223003273</div>
+                        <div class="license-org">وزارة العدل</div>
+                    </div>
+                </div>
+
+                <h3 style="font-size: 18px; font-weight: 700; color: #1e3c72; margin: 25px 0 15px;">العضويات المهنية</h3>
+                <div class="memberships">
+                    <div class="membership-badge">عضو أساسي - الهيئة السعودية للمحامين</div>
+                    <div class="membership-badge">متطوع أساسي - هيئة الهلال الأحمر السعودي</div>
+                </div>
+            </div>
+
+            <!-- Education -->
+            <div class="section">
+                <h2 class="section-title">المؤهلات الأكاديمية</h2>
+                <div class="education-item">
+                    <div class="degree">بكالوريوس في الأنظمة</div>
+                    <div class="university">جامعة نجران، المملكة العربية السعودية</div>
+                    <div class="university" style="margin-top: 5px;">التخصص: الأنظمة القانونية</div>
+                </div>
+            </div>
+
+            <!-- Experience -->
+            <div class="section">
+                <h2 class="section-title">الخبرات المهنية</h2>
+
+                <div class="experience-item">
+                    <div class="job-header">
+                        <div>
+                            <div class="job-title">محامي متدرب</div>
+                            <div class="company">مكتب المحامي ظافر سعيد اليامي | نجران</div>
+                        </div>
+                        <div class="job-date">فبراير 2021 - ديسمبر 2021</div>
+                    </div>
+                    <ul class="responsibilities">
+                        <li>تقديم الاستشارات القانونية وتمثيل العملاء في القضايا المدنية والتجارية</li>
+                        <li>إعداد وصياغة المذكرات القانونية والعقود واللوائح القضائية</li>
+                        <li>إجراء البحوث القانونية الشاملة للقضايا المعقدة</li>
+                        <li>المساعدة في التحضير للقضايا والإجراءات القضائية</li>
+                        <li>إدارة التواصل مع العملاء وتوثيق القضايا</li>
+                    </ul>
+                </div>
+
+                <div class="experience-item">
+                    <div class="job-header">
+                        <div>
+                            <div class="job-title">محامي متدرب</div>
+                            <div class="company">مكتب المحامي سالم مبارك آل فاضل | نجران</div>
+                        </div>
+                        <div class="job-date">سبتمبر 2018 - نوفمبر 2020</div>
+                    </div>
+                    <ul class="responsibilities">
+                        <li>تمثيل العملاء أمام المحاكم واللجان القضائية المختلفة</li>
+                        <li>إعداد وتقديم المستندات القانونية والالتماسات</li>
+                        <li>إجراء تحليل القضايا وتطوير استراتيجيات التقاضي</li>
+                        <li>المشاركة في المفاوضات ومناقشات التسوية</li>
+                        <li>الحفاظ على ملفات القضايا وسجلات العملاء بدقة</li>
+                    </ul>
+                </div>
+
+                <div class="experience-item">
+                    <div class="job-header">
+                        <div>
+                            <div class="job-title">محامي متدرب</div>
+                            <div class="company">مكتب المحامي الحسن بن هادي للمحاماة | نجران</div>
+                        </div>
+                        <div class="job-date">سبتمبر 2018 - نوفمبر 2018</div>
+                    </div>
+                    <ul class="responsibilities">
+                        <li>مساعدة المحامين الأقدمية في التقاضي المدني والتجاري</li>
+                        <li>إجراء البحوث والتحليلات القانونية</li>
+                        <li>صياغة الوثائق والمراسلات القانونية</li>
+                        <li>حضور اجتماعات العملاء والجلسات القضائية</li>
+                    </ul>
+                </div>
+
+                <div class="experience-item">
+                    <div class="job-header">
+                        <div>
+                            <div class="job-title">متدرب قانوني</div>
+                            <div class="company">الهيئة الابتدائية العمالية | نجران</div>
+                        </div>
+                        <div class="job-date">أبريل 2018 - مايو 2018</div>
+                    </div>
+                    <ul class="responsibilities">
+                        <li>متابعة إجراءات منازعات العمل وعمليات اتخاذ القرارات القضائية</li>
+                        <li>مراجعة قضايا قانون العمل وعقود التوظيف</li>
+                        <li>المساعدة في المهام الإدارية وإدارة ملفات القضايا</li>
+                        <li>اكتساب معرفة عملية بنظام العمل السعودي وإجراءات المحاكم</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Training -->
+            <div class="section">
+                <h2 class="section-title">الدورات التدريبية المتخصصة</h2>
+
+                <div class="training-category">
+                    <div class="category-title">الممارسة القانونية المتقدمة</div>
+                    <div class="course-list">
+                        <div class="course-item">تطبيقات متقدمة في المنازعات التجارية</div>
+                        <div class="course-item">تطبيقات متقدمة في القضايا الجزائية</div>
+                        <div class="course-item">تطبيقات متقدمة في القضايا الحقوقية (جزء أول)</div>
+                        <div class="course-item">تطبيقات متقدمة في القضايا الحقوقية (جزء ثاني)</div>
+                        <div class="course-item">تطبيقات متقدمة في القضايا الإدارية</div>
+                        <div class="course-item">تطبيقات متقدمة في المنازعات العمالية</div>
+                        <div class="course-item">تطبيقات متقدمة في العقود</div>
+                        <div class="course-item">مهارات المرافعات أمام القضاء</div>
+                        <div class="course-item">فن المرافعات أمام القضاء</div>
+                        <div class="course-item">مهارات الترافع أمام القضاء</div>
+                        <div class="course-item">مهارات البحث القانوني</div>
+                    </div>
+                </div>
+
+                <div class="training-category">
+                    <div class="category-title">الامتثال والأنظمة</div>
+                    <div class="course-list">
+                        <div class="course-item">نظام مكافحة جرائم غسيل الأموال</div>
+                        <div class="course-item">أساسيات التسجيل العيني للعقار</div>
+                        <div class="course-item">المهارات السلوكية للعاملين في التسجيل العيني للعقار</div>
+                        <div class="course-item">ربط الدلالات الأصولية بالأنظمة</div>
+                        <div class="course-item">الأمن السيبراني</div>
+                    </div>
+                </div>
+
+                <div class="training-category">
+                    <div class="category-title">الإدارة والأعمال</div>
+                    <div class="course-list">
+                        <div class="course-item">إدارة الأعمال</div>
+                        <div class="course-item">التخطيط الاستراتيجي</div>
+                        <div class="course-item">إدارة الموارد البشرية</div>
+                        <div class="course-item">إدارة التغيير</div>
+                        <div class="course-item">إعداد التقارير والمراسلات الإدارية</div>
+                        <div class="course-item">ريادة الأعمال</div>
+                    </div>
+                </div>
+
+                <div class="training-category">
+                    <div class="category-title">التطوير المهني</div>
+                    <div class="course-list">
+                        <div class="course-item">تنمية المهارات القيادية</div>
+                        <div class="course-item">القيادة الإبداعية</div>
+                        <div class="course-item">مهارات القيادة واتخاذ القرارات</div>
+                        <div class="course-item">التميز في خدمة العملاء</div>
+                        <div class="course-item">التفكير الإبداعي</div>
+                        <div class="course-item">العمل بروح الفريق</div>
+                        <div class="course-item">مهارات الحياة الوظيفية</div>
+                    </div>
+                </div>
+
+                <div class="training-category">
+                    <div class="category-title">المهارات الإدارية</div>
+                    <div class="course-list">
+                        <div class="course-item">المساعد الإداري</div>
+                        <div class="course-item">السكرتارية وإدارة المكاتب</div>
+                        <div class="course-item">تدريب المدربين (TOT)</div>
+                        <div class="course-item">إدارة التطوع</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Skills -->
+            <div class="section">
+                <h2 class="section-title">المهارات والكفاءات الأساسية</h2>
+                <div class="skills-grid">
+                    <div class="skill-category">
+                        <div class="skill-category-title">الخبرة القانونية</div>
+                        <ul class="skill-list">
+                            <li>التقاضي المدني</li>
+                            <li>القانون التجاري</li>
+                            <li>القانون الجنائي</li>
+                            <li>قانون العمل</li>
+                            <li>القانون الإداري</li>
+                            <li>صياغة ومراجعة العقود</li>
+                            <li>البحث والتحليل القانوني</li>
+                            <li>التمثيل القضائي</li>
+                            <li>خدمات التوثيق</li>
+                            <li>التسجيل العقاري</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-category">
+                        <div class="skill-category-title">المهارات المهنية</div>
+                        <ul class="skill-list">
+                            <li>إدارة علاقات العملاء</li>
+                            <li>إدارة القضايا</li>
+                            <li>الكتابة القانونية</li>
+                            <li>التفاوض والوساطة</li>
+                            <li>الامتثال التنظيمي</li>
+                            <li>تقييم المخاطر</li>
+                            <li>إعداد المستندات</li>
+                            <li>إجراءات التقديم للمحاكم</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-category">
+                        <div class="skill-category-title">المهارات التقنية</div>
+                        <ul class="skill-list">
+                            <li>إجادة الحاسب الآلي</li>
+                            <li>البحث في قواعد البيانات القانونية</li>
+                            <li>حزمة Microsoft Office</li>
+                            <li>برامج إدارة القضايا</li>
+                            <li>أنظمة إدارة المستندات</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-category">
+                        <div class="skill-category-title">المهارات الشخصية</div>
+                        <ul class="skill-list">
+                            <li>الدقة والانتباه للتفاصيل</li>
+                            <li>إدارة الوقت</li>
+                            <li>التفكير النقدي</li>
+                            <li>حل المشكلات</li>
+                            <li>التواصل الفعال</li>
+                            <li>العمل الجماعي والتعاون</li>
+                            <li>التوجه نحو خدمة العملاء</li>
+                            <li>الجدية في العمل</li>
+                            <li>الالتزام والدقة في المواعيد</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Career Objective -->
+            <div class="section">
+                <h2 class="section-title">الهدف الوظيفي</h2>
+                <div class="objective-box">
+                    البحث عن منصب قانوني متميز حيث يمكنني الاستفادة من تدريبي القانوني الشامل وتراخيصي المهنية وخبرتي العملية للمساهمة في نجاح المؤسسة. ملتزم بتقديم خدمات قانونية استثنائية وتحقيق أهداف العملاء والتطوير المستمر لقدراتي المهنية للتقدم في مسيرتي القانونية وتحقيق التطلعات المؤسسية والشخصية.
+                </div>
+            </div>
+
+            <!-- Languages -->
+            <div class="section">
+                <h2 class="section-title">اللغات</h2>
+                <div class="languages">
+                    <div class="language-item">
+                        <div class="language-name">العربية</div>
+                        <div class="language-level">اللغة الأم</div>
+                    </div>
+                    <div class="language-item">
+                        <div class="language-name">الإنجليزية</div>
+                        <div class="language-level">إجادة مهنية في العمل</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            المراجع متاحة عند الطلب
+        </div>
+    </div>
+</body>
+</html>
